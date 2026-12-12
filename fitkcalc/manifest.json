@@ -1,8 +1,8 @@
 
 {
   "id": "./",
-  "name": "FitCalc - Nutrição e Evolução",
-  "short_name": "FitCalc",
+  "name": "FitKcalc - Nutrição e Evolução",
+  "short_name": "FitKcalc",
   "description": "Acompanhe sua alimentação, treinos e evolução.",
   "start_url": "./index.html",
   "scope": "./",
