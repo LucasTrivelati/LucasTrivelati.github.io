@@ -259,29 +259,16 @@
                 Voltar ao início
             </a>
 
-            <button class="btn secondary" id="backButton" type="button">
-                Página anterior
-            </button>
+   
         </div>
 
     </main>
+<br>
 
     <footer>
         © 2026 FitKcalc Trivelati
     </footer>
 
-    <script>
-        const backButton = document.getElementById("backButton");
-
-        backButton.addEventListener("click", () => {
-            if (document.referrer &&
-                new URL(document.referrer).origin === location.origin) {
-                history.back();
-            } else {
-                location.href = "./";
-            }
-        });
-    </script>
-
 </body>
 </html>
+       
