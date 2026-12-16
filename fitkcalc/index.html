@@ -17,6 +17,8 @@
     <meta name="color-scheme" content="only light">
     <title>FitKcalc Trivelati — Nutrição e evolução</title>
     <script src="script.js"></script>
+           
+    
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -33,6 +35,7 @@
                 <a href="#metas">Metas</a>
                 <a href="#evolucao-corporal">Evolução corporal</a>
             </nav>
+            <progress id="pbar" value="" max="100"></progress>
         </div>
     </header>
 
@@ -46,6 +49,8 @@
                 <a class="btn secondary" href="#evolucao">Ver evolução</a>
             </div>
         </section>
+        
+        
 
         <section class="section" id="painel">
             <div class="heading">
@@ -53,7 +58,7 @@
                     <h2>Resumo do dia</h2>
                     <p class="muted">Os números correspondem à data selecionada.</p>
                 </div>
-                <span class="badge"><span class="dot"></span> Salvamento automático</span>
+                
             </div>
             <div class="card" style="margin-bottom:15px">
                 <div class="field"><label for="selectedDate">Dia que você quer consultar</label><input id="selectedDate"
