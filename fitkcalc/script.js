@@ -1828,6 +1828,21 @@ if ("serviceWorker" in navigator) {
                 renderBodyMeasureChart();
             }, 120);
         });
+        
+        /*
+        Progress bar e Posição y       
+         */
+         
+window.addEventListener("scroll", () => {
+  const posicaoY = window.scrollY;
+  const Ytotal = document.documentElement.scrollHeight - window.innerHeight; 
+  const pbar = document.getElementById('pbar');
+  pbar.value = (posicaoY / Ytotal) * 100;
+});
+
+        
+        
+
 
         /* =========================================
            NAVEGAÇÃO DE DATAS
